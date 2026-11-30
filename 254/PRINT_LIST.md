@@ -1,19 +1,20 @@
 # Print list
 
-119 printed parts. Every one fits a 256 mm bed.
+130 printed parts. Every one fits a 256 mm bed.
 
-The STL files are in millimeters and sit in their assembled position, not in print orientation. Turn each part in your slicer so its largest flat face is on the bed.
+The STL files are in millimeters. Tube parts sit in the tube's own frame with the optical axis upright, and mount parts sit where they go on the mount. Turn each part in your slicer so its largest flat face is on the bed.
 
 These files have not been test printed yet. Print one part of each kind before you print a full set, and report fit problems as an issue.
 
 ## Settings
 
-* Tube rings, dust cap, camera pod and feet: ASA
+* Tube rings, fork arms, feet and dust cap: ASA
+* Camera carriage: PETG or ASA without carbon fill, so its spring finger can flex
 * Everything else: PETG CF
 * Fork arms and altitude hubs: 6 walls, 30% gyroid infill
-* Loaded joints use through bolts with washers and nuts
+* Heat set inserts go in the lower nodes, the camera ring and the camera sleeve
 
-## Tube, lower half
+## Mirror box
 
 Folder: stl/optics_module
 
@@ -21,41 +22,34 @@ Folder: stl/optics_module
 * Stringers, 8: stringer_rear_1 to 4 and stringer_front_1 to 4. Bolt along each seam. The bore takes the 8 mm carbon rod
 * Band segments, 8: rear_band_s_1 to 4 and joint_band_rear_s_1 to 4
 * Coupler segments, 4: tube_coupler_s_1 to 4. They join the two rings
-* Rear cap quadrants, 4: rear_cap_q_1 to 4. Three holes give a hex key access to the collimation bolts
+* Rear cap quadrants, 4: rear_cap_q_1 to 4
 * Trunnion blocks, 2: trunnion_block_right and trunnion_block_left
-
-## Tube, upper half
-
-Folder: stl/camera_head
-
-* Tube ring quadrants, 8: camera_head_lower_ring_q_1 to 4 and camera_head_upper_ring_q_1 to 4. ASA, printed upright
-* Stringers, 8: stringer_head_lower_1 to 4 and stringer_head_upper_1 to 4
-* Band segments, 8: joint_band_head_s_1 to 4 and front_band_s_1 to 4
-* Spigot and coupler segments, 8: head_spigot_s_1 to 4 and head_coupler_s_1 to 4
-* Dust cap quadrants, 4: dust_cap_q_1 to 4. ASA
-* Camera pod, 1: camera_pod. ASA
+* Cable clips, 2: cable_clip_tube_1 and 2. They snap over the cable on the left side of the mirror box
 
 ## Mirror cell
 
 Folder: stl/mirror_cell
 
-* Cell brackets, 3: cell_bracket_1 to 3. They bolt to the tube wall and carry the collimation bolts
-* Whiffle triangles, 3: whiffle_triangle_1 to 3. Nine cork or felt pads go on the triangles
-* Edge posts, 2: edge_post_1 and 2
+* Cell brackets, 3: cell_bracket_1 to 3. They bolt to the tube wall and carry the collimation screws
+* Whiffle triangles, 3: whiffle_triangle_1 to 3. A cork pad goes on each of the nine support points
+* Mirror clips, 3: mirror_clip_1 to 3. Each one grips the edge of the steel plate with an M3 screw and holds the mirror when the tube points down
+* Collimation knobs, 3: collimation_knob_1 to 3. Glue one onto each collimation screw
 
-## Secondary and spider
+## Truss and camera ring
 
-Folder: stl/secondary_and_spider
+Folder: stl/truss_and_camera_ring
 
-* Spider ring segments, 4: spider_ring_q_1 to 4
-* Spider hub, 1: spider_hub
-* Secondary holder, 1: secondary_holder. Sized for the 88 mm secondary
-
-## Focuser
-
-Folder: stl/focuser
-
-* focuser_saddle, rail_beam and camera_carriage_bracket
+* Rod end balls, 12: rod_end_ball_1a to 6b. Glue one onto each end of the six carbon rods
+* Lower nodes, 3: truss_node_lower_1 to 3. Two M4 bolts hold each one to the mirror box
+* Lower caps, 3: truss_cap_lower_1 to 3
+* Camera ring, 9: camera_ring_lower_1 to 3 and camera_ring_upper_1 to 6. Two layers with the seams staggered, screwed together with M4 screws
+* Upper caps, 3: truss_cap_upper_1 to 3
+* Truss knobs, 6: truss_knob_lower_1 to 3 and truss_knob_upper_1 to 3. Each knob clamps one cap over two balls. Undo the six knobs and the truss comes apart
+* Camera sleeve, 1: camera_sleeve. The four spider vanes screw to its bosses
+* Camera carriage, 1: camera_carriage. It holds the camera and slides in the sleeve
+* Focus motor cap, 1: focus_motor_cap
+* Cable clips, 3: cable_clip_rod_1 to 3. They snap onto truss rod 4
+* Dust cap quadrants, 4: dust_cap_q_1 to 4. ASA. They cover the mirror box when the truss is off
 
 ## Altitude hubs
 
@@ -67,12 +61,13 @@ Folder: stl/altitude_hubs
 
 Folder: stl/fork
 
-* Fork arm halves, 4: fork_arm_right_lower, fork_arm_right_upper, fork_arm_left_lower, fork_arm_left_upper. 6 walls, 30% gyroid
+* Fork arm halves, 4: fork_arm_right_lower, fork_arm_right_upper, fork_arm_left_lower and fork_arm_left_upper. ASA, 6 walls, 30% gyroid
 * Fork floor halves, 2: fork_floor_left and fork_floor_right
 * Arm gussets, 4: arm_gusset_1 to 4
-* Arm joint tabs, 4: arm_joint_tab_right_front, right_back, left_front, left_back
-* Covers, 3: motor_cover, cable_cover_left, cable_cover_right
-* drive_bulkhead, turntable_spacer and hollow_pivot_post
+* Arm joint tabs, 4: arm_joint_tab_right_front, right_back, left_front and left_back
+* Covers, 3: motor_cover, cable_cover_left and cable_cover_right
+* Floor cable channel, 1: floor_cable_channel. It carries the camera cable to the pivot
+* drive_bulkhead, turntable_spacer and hollow_pivot_post. The post has a slot so the camera cable drops in from the side
 
 ## Base
 
@@ -80,3 +75,9 @@ Folder: stl/base
 
 * Azimuth ring segments, 6: azimuth_ring_segment_1 to 6
 * Feet, 3: foot_base, foot_base_1 and foot_base_2. ASA
+
+## Azimuth drive
+
+Folder: stl/azimuth_drive
+
+* Motor standoffs, 4: motor_standoff_1 to 4
